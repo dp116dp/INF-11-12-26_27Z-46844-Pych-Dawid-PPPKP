@@ -14,19 +14,26 @@ def slices(values):
 def edit_list(values):
     # Change values in place: append 4, insert 0 at the front, remove the first 2, extend with [5, 6].
     # Then pop the last element and return it. remove() raises ValueError if 2 is missing.
-    dq = deque(values)
-    dq.append(4)
-    dq.appendleft(0)
-    dq.remove(2)
-    dq.extend([5, 6])
-    return dq.pop()
+    values.append(4)
+    values.insert(0, 0)
+    values.remove(2)
+    values.extend([5, 6])
+    return values.pop()
     pass
 
-
+#check this again how it works yknow
 def run_stack(operations):
     # A stack is last in, first out (LIFO). Use a list: append() to push, pop() to pop.
     # operations is a list of ("push", value) or ("pop",). Return the popped values in order.
     # Popping an empty stack raises IndexError.
+    stack = []
+    popped_values = []
+    for operation in operations:
+        if operation[0] == "push":
+            stack.append(operation[1])
+        elif operation[0] == "pop":
+            popped_values.append(stack.pop())
+    return popped_values
     pass
 
 
