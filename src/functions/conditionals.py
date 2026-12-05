@@ -1,6 +1,11 @@
 def sign(value):
     # Return -1, 0, or 1 based on value.
-    return "-1" if value <0 else "0" if value == 0 else "1"
+    if value<0: 
+        return -1
+    elif value == 0:
+        return 0
+    else:
+        return 1
     pass
 
 
@@ -67,18 +72,29 @@ def classify_temperature(temperature):
 def clamp_to_limit(value, limit):
     # If value is greater than limit, replace it with limit. Return value.
     # A single if without else - nothing happens when the condition is False.
+    if value > limit:
+        value = limit
+    return value
     pass
 
 
 def is_leap_year(year):
     # Return True for years divisible by 4, except years divisible by 100 that are not divisible by 400.
     # Use one condition combining and/or/not.
+    return (year % 4 == 0) and not (year % 100 == 0 and year % 400 != 0)
     pass
 
 
 def ticket_price(age, is_student):
     # Return 5 for age below 18. Otherwise check is_student inside that branch (nested if):
     # return 10 for students and 20 for everyone else.
+    if age <18:
+        return 5
+    else:
+        if is_student:
+            return 10
+        else:
+            return 20
     pass
 
 
@@ -86,4 +102,16 @@ def http_status(code):
     # Use match/case: 200 -> "OK", 404 -> "Not Found", 500 | 502 | 503 -> "Server Error",
     # any other code from 400 to 499 -> "Client Error" (a case with a guard: case c if ...),
     # anything else -> "Unknown" (the wildcard case _).
+    match code:
+        case 200:
+            return "OK"
+        case 404:
+            return "Not Found"
+        case 500 | 502 | 503:
+            return "Server Error"
+        case c if 400<= c < 500:
+            return "Client Error"
+        case _:
+            return "Unknown"
+        
     pass
