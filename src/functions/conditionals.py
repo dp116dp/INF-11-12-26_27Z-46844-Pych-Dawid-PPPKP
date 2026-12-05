@@ -1,15 +1,20 @@
 def sign(value):
     # Return -1, 0, or 1 based on value.
+    return "-1" if value <0 else "0" if value == 0 else "1"
     pass
 
 
 def absolute_value(value):
     # Return value without its sign.
+    if value <0:
+        return -value
+    else:
+        return value
     pass
-
 
 def max_of_two(a, b):
     # Return the larger value.
+    return a if a>b else b
     pass
 
 
@@ -19,6 +24,16 @@ def grade(score):
     # Return C for scores of 70 or more.
     # Return D for scores of 60 or more.
     # Return F for lower scores.
+    if score >= 90:
+        return "A"
+    elif score >= 80:
+        return "B"
+    elif score >= 70:
+        return "C"
+    elif score >= 60:
+        return "D"
+    else: 
+        return "F"
     pass
 
 
@@ -27,11 +42,25 @@ def fizz_buzz(value):
     # Return Fizz for multiples of 3.
     # Return Buzz for multiples of 5.
     # Return the value otherwise.
+    if value % 3 == 0 and value % 5 == 0:
+        return "FizzBuzz"
+    elif value % 3 == 0:
+        return "Fizz"
+    elif value % 5 == 0:
+        return "Buzz"
+    else:
+        return value
     pass
 
 
 def classify_temperature(temperature):
     # Return cold below 15, warm from 15 to below 25, hot from 25 up.
+    if temperature < 15:
+        return "cold"
+    elif temperature <25:
+        return "warm"
+    else:
+        return "hot"
     pass
 
 
