@@ -4,12 +4,22 @@ from collections import deque
 def slices(values):
     # Return the tuple (values[1:3], values[-2:], values[::2], values[::-1]).
     # A slice is [start:stop:step]; stop is excluded, negative indexes count from the end, and the original is not changed.
+    dq = deque(values)
+    return (values[1:3], values[-2:], values[::2], values[::-1])
+    print(dq)
     pass
 
-
+#below test command 
+#python3 -m unittest tests.unit.functions.test_data_structures.TestDataStructures.test_list_methods_change_the_list_in_place -v
 def edit_list(values):
     # Change values in place: append 4, insert 0 at the front, remove the first 2, extend with [5, 6].
     # Then pop the last element and return it. remove() raises ValueError if 2 is missing.
+    dq = deque(values)
+    dq.append(4)
+    dq.appendleft(0)
+    dq.remove(2)
+    dq.extend([5, 6])
+    return dq.pop()
     pass
 
 
