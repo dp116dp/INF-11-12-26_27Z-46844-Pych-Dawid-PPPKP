@@ -1,71 +1,71 @@
 def get_type_name(value):
     # Return the type name of value.
-    pass
+    return type(value). __name__
 
 
 def to_int(value):
     # Convert value to an integer.
-    pass
+    return int(value)
 
 
 def to_float(value):
     # Convert value to a float.
-    pass
+    return float(value)
 
 
 def to_str(value):
     # Convert value to a string.
-    pass
+    return str(value)
 
 
 def to_bool(value):
     # Convert value to a boolean.
-    pass
+    return bool(value)
 
 
 def is_integer(value):
     # Check if value is an integer. bool is not an integer here.
-    pass
+    return(type(value))==int
 
 
 def is_float(value):
     # Check if value is a float.
-    pass
+    return(type(value))==float
 
 
 def true_division_type(a, b):
     # Return the type name of a / b. True division always returns a float.
-    pass
+    return type(a/b).__name__
 
 
 def floor_division_type(a, b):
     # Return the type name of a // b. The result type depends on the operands.
-    pass
+    return type(a//b).__name__
 
 
 def truncate(value):
     # Return value as an integer truncated toward zero (not rounded).
-    pass
+    return int(value)
 
 
 def sum_of_tenths():
     # Return the sum of 0.1 and 0.2.
-    pass
+    return 0.1+0.2
 
 
 def repeat(text, times):
     # Return text repeated times times (text * times).
-    pass
+    return text*times
 
 
 def to_bytes(text):
     # Return text encoded to bytes (utf-8).
-    pass
+    return text.encode('utf-8')
 
 
 def is_none(value):
     # Check if value is None. Only None - not 0, "", [] or False.
-    pass
+    return value is None
 
 
 def add_one(value):
