@@ -35,7 +35,7 @@ def run_stack(operations):
             popped_values.append(stack.pop())
     return popped_values
     pass
-
+#d
 
 def run_queue(operations):
     # A queue is first in, first out (FIFO). Use collections.deque: append() to enqueue, popleft() to dequeue.
