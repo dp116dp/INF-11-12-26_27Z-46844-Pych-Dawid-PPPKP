@@ -6,7 +6,7 @@ def sign(value):
         return 0
     else:
         return 1
-    pass
+    
 
 
 def absolute_value(value):
@@ -15,12 +15,11 @@ def absolute_value(value):
         return -value
     else:
         return value
-    pass
+    
 
 def max_of_two(a, b):
     # Return the larger value.
     return a if a>b else b
-    pass
 
 
 def grade(score):
@@ -39,7 +38,6 @@ def grade(score):
         return "D"
     else: 
         return "F"
-    pass
 
 
 def fizz_buzz(value):
@@ -55,7 +53,6 @@ def fizz_buzz(value):
         return "Buzz"
     else:
         return value
-    pass
 
 
 def classify_temperature(temperature):
@@ -66,7 +63,7 @@ def classify_temperature(temperature):
         return "warm"
     else:
         return "hot"
-    pass
+    
 
 
 def clamp_to_limit(value, limit):
@@ -75,14 +72,13 @@ def clamp_to_limit(value, limit):
     if value > limit:
         value = limit
     return value
-    pass
+    
 
 
 def is_leap_year(year):
     # Return True for years divisible by 4, except years divisible by 100 that are not divisible by 400.
     # Use one condition combining and/or/not.
     return (year % 4 == 0) and not (year % 100 == 0 and year % 400 != 0)
-    pass
 
 
 def ticket_price(age, is_student):
@@ -95,7 +91,7 @@ def ticket_price(age, is_student):
             return 10
         else:
             return 20
-    pass
+    
 
 
 def http_status(code):
@@ -114,4 +110,3 @@ def http_status(code):
         case _:
             return "Unknown"
         
-    pass
